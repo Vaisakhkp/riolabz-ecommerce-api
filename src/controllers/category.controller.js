@@ -1,4 +1,5 @@
 const Category = require('../models/Category');
+const Product = require('../models/Product');
 const AppError = require('../utils/AppError');
 const asyncHandler = require('../utils/asyncHandler');
 const {
@@ -102,6 +103,11 @@ const deleteCategory = asyncHandler(async (req, res, next) => {
     return next(new AppError('Cannot delete category that has subcategories', 400));
   }
 
+  const hasProducts = await Product.exists({ category: category._id });
+  if (hasProducts) {
+    return next(new AppError('Cannot delete category that has assigned products', 400));
+  }
+  
   await category.deleteOne();
 
   res.status(200).json({
