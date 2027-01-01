@@ -4,8 +4,8 @@ Backend REST API for an e-commerce app built with Node.js, Express, MongoDB , an
 
 ## Features
 
-- **Users & Auth:** Registration, login, JWT auth, role-based access (`admin`, `customer`), profile endpoint, and admin user activation/deactivation.
-- **Multi-Level Categories:** Unlimited nested categories using parent references, full category tree endpoint, circular reference checks on update, and delete protection when subcategories or products exist.
+- **Users & Auth:** Registration, login, JWT auth, role based access (admin & customer), profile endpoint, and admin user activation/deactivation.
+- **Multi Level Categories:** Unlimited nested categories using parent references, full category tree endpoint, circular reference checks on update, and delete protection when subcategories or products exist.
 - **Products:** Admin CRUD, customer listing with search, price range filter, sorting, pagination, and recursive category filtering.
 - **Orders:** Customer order placement with backend price calculation, atomic stock deduction inside MongoDB transactions, stock restoration on cancellation and status workflow validation.
 
@@ -15,11 +15,11 @@ Backend REST API for an e-commerce app built with Node.js, Express, MongoDB , an
 - MongoDB, Mongoose
 - JWT , bcryptjs
 - Joi for request validation
-- `helmet`, `cors`, `morgan`, `express-rate-limit`
+- helmet, cors, morgan, express-rate-limit
 
-## Local Setup
 
-### Requirements
+
+## Setup Requirements
 - Node.js 18+
 - MongoDB Atlas
 
