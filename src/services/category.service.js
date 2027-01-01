@@ -41,7 +41,7 @@ const validateParentAssignment = async (categoryId, newParentId) => {
 
   if (!categoryId) return;
 
-  // Walk upward from the proposed parent; if we hit categoryId, it's a cycle
+ 
   const targetId = categoryId.toString();
   const visited = new Set([newParentId.toString()]);
   let currentParentId = parentDoc.parent ? parentDoc.parent.toString() : null;

@@ -12,7 +12,7 @@ const protect = asyncHandler(async (req, res, next) => {
   const token = authHeader.split(' ')[1];
   const decoded = jwt.verify(token, process.env.JWT_SECRET);
 
-  // Re-check DB so deactivated users lose access immediately
+  
   const user = await User.findById(decoded.id);
   if (!user) {
     return next(new AppError('User no longer exists', 401));
