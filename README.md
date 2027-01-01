@@ -25,6 +25,6 @@ Backend REST API for an e-commerce app built with Node.js, Express, MongoDB , an
 
 ### 1. Clone and install
 ```bash
-git clone <repo-url>
+git clone https://github.com/Vaisakhkp/riolabz-ecommerce-api.git
 cd ecommerce-api
 npm install
