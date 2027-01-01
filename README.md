@@ -20,7 +20,7 @@ Backend REST API for an e-commerce app built with Node.js, Express, MongoDB , an
 
 
 ## Setup Requirements
-- Node.js 18+
+- Node.js 18
 - MongoDB Atlas
 
 ### 1. Clone and install
@@ -28,3 +28,15 @@ Backend REST API for an e-commerce app built with Node.js, Express, MongoDB , an
 git clone https://github.com/Vaisakhkp/riolabz-ecommerce-api.git
 cd ecommerce-api
 npm install
+
+
+Configure `.env` , see `.env.example`
+
+```bash
+npm run seed:admin
+npm start
+```
+
+## Postman Collection
+
+All endpoints is included in postman and  is in `docs/riolabz ecommerce API.postman_collection.json`.set `adminToken` and `customerToken` in the collection variables.
